@@ -1,0 +1,39 @@
+# Symbols that the vendor audio modules in /vendor/lib/modules import from the
+# part of techpack/audio that the shipped kernel has built in (one per line).
+# Without every one of them exported, none of the audio modules can load.
+#
+# snd-soc-sdm845
+afe_clear_config
+afe_set_config
+afe_set_lpass_clock_v2
+audio_notifier_deregister
+audio_notifier_register
+q6core_is_adsp_ready
+# snd-soc-wcd-spi
+wcd_spi_access_ctl
+# snd-soc-wcd934x
+apr_get_subsys_state
+# snd-soc-wcd9xxx
+afe_set_lpass_clk_cfg
+# snd-soc-wsa881x
+__devm_regmap_init_swr
+swr_connect_port
+swr_disconnect_port
+swr_driver_register
+swr_driver_unregister
+swr_get_logical_dev_num
+swr_read
+swr_remove_device
+swr_remove_from_group
+swr_slvdev_datapath_control
+swr_write
+# swr-wcd-ctrl
+of_register_swr_devices
+swr_device_down
+swr_device_up
+swr_master_add_boarddevices
+swr_port_response
+swr_register_master
+swr_reset_device
+swr_set_device_group
+swr_unregister_master
